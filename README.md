@@ -87,6 +87,7 @@ Websites and front ends built on borrowed rails. No accounts, no tracking, no ce
 **Self-hosted & privacy tools**
 
 - **[ama](https://github.com/hamr0/ama)** — A browser sidebar that answers questions about a whole website, not just the page you're on. It crawls and reads relevant pages, translates foreign-language content, and replies in English using your existing ChatGPT, Claude or Gemini subscription. No API keys, no accounts.
+- **[barefeed](https://github.com/hamr0/barefeed)** — A Firefox extension that puts everything you follow in one chronological, ad-free scroll. RSS where it exists; otherwise it reads the pages you're logged in to, using barebrowse's approach. No AI, no server, no account. [WIP]
 - **[privpn](https://github.com/hamr0/privpn)** — Turns a cheap Linux VPS into your own WireGuard VPN with one script that handles setup, peers and connect/disconnect. Your server, your keys. Nothing rests on a provider's "no-logs" promise.
 - **[privcloud](https://github.com/hamr0/privcloud)** — A self-hosted home server for photo backup, music streaming, files and remote access. One script takes a fresh Fedora install to fully running. Replaces iCloud, Google Photos and Google Drive.
 - **[wearehere](https://github.com/hamr0/wearehere)** — A browser extension that shows who is tracking you on the page and acts on it. It scores each site, cleans up tracker cookies, blurs your device fingerprint, and flags hostile terms in the fine print. Local only, no account.
