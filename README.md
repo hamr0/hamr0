@@ -46,6 +46,7 @@ Boilerplate pieces for agents and LLM tool calling · light enough to read in an
 - **[barebrowse](https://github.com/hamr0/barebrowse)** — Gives an agent a real browser with your own logins, on Chromium or Firefox. It returns a short, pruned page the agent can click and type on, so it uses far fewer tokens. Replaces Playwright, Selenium, Puppeteer.
 - **[baremobile](https://github.com/hamr0/baremobile)** — Gives an agent control of real Android and iOS devices: read the screen, tap, type, swipe, launch apps. The screen comes back as a pruned snapshot, with zero runtime dependencies. Replaces Appium, Espresso, XCUITest.
 - **[beeperbox](https://github.com/hamr0/beeperbox)** — Plugs an agent into 50+ messengers (WhatsApp, iMessage, Signal, Telegram, Slack, …) through one MCP endpoint instead of one SDK each. Run it as a Docker appliance with headless Beeper bundled, or as a lite `npx` layer over your own Beeper.
+- **[bareoffice](https://github.com/hamr0/bareoffice)** — Gives an agent hands for office files: read and edit docx, xlsx and csv through one library, CLI or MCP server. Every change is logged per paragraph and per cell, before → after, in a signed hash-chained log kept out of the agent's reach, so you always know who changed what. Zero dependencies. [WIP]
 
 *Rails — build and guard your own agent*
 
