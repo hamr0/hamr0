@@ -1,6 +1,6 @@
 # Hey, I'm Amr 👋
 
-📍 **NL** · <!-- STATS -->⭐ 221 stars | 🔱 20 forks | 📦 55 repos<!-- /STATS -->
+📍 **NL** · <!-- STATS -->⭐ 221 stars | 🔱 19 forks | 📦 56 repos<!-- /STATS -->
 
 > FDE · AI-Native Builder. **Verified agent workflows**, agent rails, **privacy and agent authN/authZ**, and **privacy-first products** — no accounts, no tracking, open rails over rented infrastructure.
 
